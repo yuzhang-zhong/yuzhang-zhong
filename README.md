@@ -1,4 +1,4 @@
-## Yuzhang Zhong · 钟宇璋&emsp;&emsp;&emsp;<img src="https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-zhong/main/assets/banban-header.svg" alt="Pixel Banban sitting, blinking, walking, playing and napping" width="90" height="48" align="absmiddle" /> <img src="https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-zhong/main/assets/banban-credit.svg" alt="My original character from Stray Cat Simulator" width="150" height="12" align="absmiddle" />
+## Yuzhang Zhong · 钟宇璋&emsp;&emsp;&emsp;<img src="https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-zhong/5ed1ba51e829564101c97cae0a3b747d94720f2b/assets/banban-header-natural-walk.svg" alt="Pixel Banban sitting, blinking, walking, playing and napping" width="90" height="48" align="absmiddle" /> <img src="https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-zhong/main/assets/banban-credit.svg" alt="My original character from Stray Cat Simulator" width="150" height="12" align="absmiddle" />
 
 **Human–Agent Interaction · CS & NLP**
 
